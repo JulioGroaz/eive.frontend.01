@@ -9,25 +9,12 @@
 </template>
 
 <script setup>
-import { useHead } from '@unhead/vue'
-useHead({
-  title: 'Servizi — Eive',
-  meta: [
-    { name: 'description', content: 'Sviluppo siti, web app, e-commerce e integrazioni API. UX, performance e SEO.' },
-    { property: 'og:title', content: 'Servizi — Eive' },
-    { property: 'og:description', content: 'Siti, web app, e-commerce, integrazioni API.' },
-    { property: 'og:type', content: 'website' }
-  ],
-  link: [
-    { rel: 'canonical', href: 'https://www.esempio.it/servizi' }
-  ]
-})
+// ...rimosso useHead per ora...
 </script>
 
 <style scoped>
 .servizi {
-  background: #0ea5e9;
-  /* azzurro */
+  background: #0ea5e9; /* azzurro */
   color: #003244;
 }
 </style>

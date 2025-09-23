@@ -1,15 +1,21 @@
 <template>
   <header class="site-header">
     <nav class="nav">
-      <router-link to="/" class="brand">Eive</router-link>
-      <ul>
-        <li><router-link to="/">Home</router-link></li>
-        <li><router-link to="/servizi">Servizi</router-link></li>
-        <li><router-link to="/contatti">Contatti</router-link></li>
-      </ul>
+      <div class="container">
+        <router-link to="/" class="brand">Eive</router-link>
+        <ul>
+          <li><router-link to="/">Home</router-link></li>
+          <li><router-link to="/servizi">Servizi</router-link></li>
+          <li><router-link to="/contatti">Contatti</router-link></li>
+        </ul>
+      </div>
     </nav>
   </header>
-  <router-view />
+
+  <main class="site-main">
+    <router-view />
+  </main>
+
   <footer class="site-footer">
     <small>© {{ new Date().getFullYear() }} Eive. Tutti i diritti riservati.</small>
   </footer>
@@ -27,22 +33,39 @@
   z-index: 10;
 }
 
+/* altezze fisse coerenti con il padding del body (64/40) */
 .site-header {
   top: 0;
+  height: 64px;
+  background: #111827;
+  color: #fff;
 }
 
 .site-footer {
   bottom: 0;
-  text-align: center;
-  padding: .5rem 1rem;
-  opacity: .8;
+  height: 40px;
+  background: #111827;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: .9;
 }
 
+/* nav a tutta altezza header, con contenitore centrale */
 .nav {
+  height: 100%;
+}
+
+.container {
+  height: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: .75rem 1rem;
+  justify-content: space-between;
 }
 
 .nav ul {
@@ -56,9 +79,13 @@
 .nav a {
   text-decoration: none;
   font-weight: 600;
+  color: #fff;
 }
 
-.brand {
-  font-weight: 800;
+.brand { font-weight: 800; }
+
+/* il contenitore dei contenuti tra header e footer */
+.site-main {
+  min-height: calc(100svh - 64px - 40px);
 }
 </style>
