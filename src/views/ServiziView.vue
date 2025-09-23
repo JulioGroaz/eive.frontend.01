@@ -14,7 +14,8 @@
 
 <style scoped>
 .servizi {
-  background: #0ea5e9; /* azzurro */
+  background: #0ea5e9;
+  /* azzurro */
   color: #003244;
 }
 </style>

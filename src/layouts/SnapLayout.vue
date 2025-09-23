@@ -21,9 +21,9 @@ function collectSections() {
   sections.value = els.map((el) => {
     const id =
       el.classList.contains('home') ? 'home' :
-      el.classList.contains('servizi') ? 'servizi' :
-      el.classList.contains('contatti') ? 'contatti' :
-      el.getAttribute('data-section') || ''
+        el.classList.contains('servizi') ? 'servizi' :
+          el.classList.contains('contatti') ? 'contatti' :
+            el.getAttribute('data-section') || ''
     return { el, id }
   })
 }
@@ -159,7 +159,8 @@ watch(() => route.name, (name) => {
 
 <style scoped>
 .snap-wrap {
-  height: calc(100svh - 64px - 40px); /* spazio tra header e footer fissi di App.vue */
+  height: calc(100svh - 64px - 40px);
+  /* spazio tra header e footer fissi di App.vue */
   overflow-y: auto;
   scroll-snap-type: y mandatory;
   scroll-behavior: smooth;

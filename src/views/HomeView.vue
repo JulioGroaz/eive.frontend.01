@@ -16,7 +16,8 @@
 
 <style scoped>
 .home {
-  background: #ef4444; /* rosso */
+  background: #ef4444;
+  /* rosso */
   color: #450a0a;
 }
 </style>

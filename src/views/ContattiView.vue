@@ -14,7 +14,8 @@ import ContactForm from '@/components/ContactForm.vue'
 
 <style scoped>
 .contatti {
-  background: #22c55e; /* verde */
+  background: #22c55e;
+  /* verde */
   color: #05331a;
 }
 </style>

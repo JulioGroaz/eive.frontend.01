@@ -82,7 +82,9 @@
   color: #fff;
 }
 
-.brand { font-weight: 800; }
+.brand {
+  font-weight: 800;
+}
 
 /* il contenitore dei contenuti tra header e footer */
 .site-main {
